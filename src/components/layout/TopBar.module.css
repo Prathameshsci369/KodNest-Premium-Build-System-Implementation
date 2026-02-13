@@ -1,0 +1,53 @@
+.topBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-2) var(--space-4);
+    background-color: #FFFFFF;
+    border-bottom: 1px solid var(--color-border);
+    height: 64px;
+}
+
+.projectName {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--color-text);
+}
+
+.progress {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.badgeNotStarted {
+    background-color: #E0E0E0;
+    color: #666;
+}
+
+.badgeInProgress {
+    background-color: #E3F2FD;
+    /* Light blue/gray - wait, keep it generic or use accent? */
+    background-color: rgba(245, 127, 23, 0.1);
+    /* Warning color background */
+    color: var(--color-warning);
+}
+
+.badgeShipped {
+    background-color: rgba(46, 125, 50, 0.1);
+    /* Success color background */
+    color: var(--color-success);
+}

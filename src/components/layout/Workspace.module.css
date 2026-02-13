@@ -1,0 +1,23 @@
+.workspace {
+    display: flex;
+    height: calc(100vh - 64px - 60px);
+    /* TopBar height - Footer height approx */
+    overflow: hidden;
+}
+
+.primary {
+    flex: 7;
+    /* 70% */
+    padding: var(--space-4);
+    overflow-y: auto;
+    background-color: var(--color-bg);
+}
+
+.secondary {
+    flex: 3;
+    /* 30% */
+    background-color: #FFFFFF;
+    border-left: 1px solid var(--color-border);
+    padding: var(--space-3);
+    overflow-y: auto;
+}
